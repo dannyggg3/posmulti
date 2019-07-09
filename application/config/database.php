@@ -40,7 +40,7 @@
 // The following values will probably need to be changed.
 $db['default']['username'] = 'root';
 $db['default']['password'] = '';
-$db['default']['database'] = 'posmulti';
+$db['default']['database'] = 'calzadomaryan';
 
 // The following values can probably stay the same.
 $db['default']['hostname'] = 'localhost';
